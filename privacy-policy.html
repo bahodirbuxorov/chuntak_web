@@ -34,7 +34,7 @@
                 <p><strong>Contact Email:</strong> buxorovbahodir11@gmail.com</p>
                 <p><strong>Phone:</strong> +998998019353</p>
                 <p><strong>Website:</strong> https://chuntak.uz</p>
-                <p><strong>Last Updated:</strong> December 28, 2026</p>
+                <p><strong>Last Updated:</strong> December 29, 2026</p>
             </div>
 
             <h2>1. Introduction</h2>
@@ -45,10 +45,10 @@
             <p>The App has two separate parts, and they handle data differently:</p>
             <ul>
                 <li><strong>Personal debts</strong> – your own list of loans and debts. No account is needed and the data stays on your device.</li>
-                <li><strong>Chuntak Korxona</strong> ("Company") – an optional online section for the staff of a company that uses it. It needs a login
-                given by the company's administrator, and its data is kept on our server.</li>
+                <li><strong>Chuntak Korxona</strong> ("Company") – an optional online section for companies. Anyone can register a company in it;
+                its employees get their logins from the company's administrator. Its data is kept on our server.</li>
             </ul>
-            <p>If you do not sign in to Korxona, nothing you enter in the App is sent to us.</p>
+            <p>If you do not register or sign in to Korxona, nothing you enter in the App is sent to us.</p>
 
             <h2>2. Personal Debts: Data on Your Device</h2>
 
@@ -79,7 +79,7 @@
             <h2>3. Chuntak Korxona: Data on Our Server</h2>
 
             <h3>3.1. What Is Collected</h3>
-            <p>Only when a person signs in to Korxona, the following is sent to our server and stored there:</p>
+            <p>Only when a person registers a company or signs in to Korxona, the following is sent to our server and stored there:</p>
             <ul>
                 <li><strong>Account:</strong> name, login, password (stored only as a hash, never as text) and access rights</li>
                 <li><strong>Company details:</strong> name, phone, address and the text printed on receipts</li>
@@ -88,13 +88,13 @@
                 <li><strong>Change history:</strong> who added, changed or deleted a record, and when</li>
             </ul>
             <p>
-                The IP address of a sign-in attempt is used to limit password guessing. It is held in the server's memory for
+                The IP address of a sign-in or registration attempt is used to limit password guessing and mass registration. It is held in the server's memory for
                 a short time and is not saved in the database.
             </p>
 
             <h3>3.2. Who Can See It</h3>
             <ul>
-                <li>Staff of the same company, within the rights set by its administrator</li>
+                <li>Staff of the same company, within the rights set by its administrator. Companies cannot see the data of one another</li>
                 <li>We, as the operator of the server, when needed to run, repair or support the service</li>
                 <li>Our hosting provider, which supplies the server (located in Lithuania, European Union)</li>
                 <li>Anyone who has the link to a receipt, if a staff member shares it. The link opens only that one receipt</li>
@@ -106,7 +106,7 @@
 
             <h3>3.3. How Long It Is Kept</h3>
             <ul>
-                <li>Records and accounts are kept while the company uses Korxona, or until their deletion is requested</li>
+                <li>Records and accounts are kept while the company uses Korxona, or until they are deleted (see section 7.2)</li>
                 <li>A sign-in ends after 30 days without use, or when you sign out</li>
                 <li>Backup copies of the database are kept for 30 days and then deleted</li>
             </ul>
@@ -145,12 +145,18 @@
                 <li>Uninstalling the App removes its data from the device</li>
                 <li>Reports can be exported as PDF or CSV files. You decide where to share them</li>
             </ul>
-            <h3>7.2. Korxona</h3>
+            <h3 id="delete-korxona-account">7.2. Korxona: Deleting an Account and Its Data</h3>
+            <ul>
+                <li><strong>The whole company, in the App or at korxona.chuntak.uz:</strong> sign in as its administrator, open Settings →
+                Delete company, and confirm with your password. The company, the logins of all its users and all its records (sales, orders,
+                payments, debts, clients, employees, products, stock and change history) are deleted at once. This cannot be undone</li>
+                <li><strong>The login of one employee:</strong> the administrator of the company can turn it off at any time. To have it deleted, write to us at the address below</li>
+                <li><strong>Without the App:</strong> write to <a href="mailto:buxorovbahodir11@gmail.com">buxorovbahodir11@gmail.com</a> with
+                the name of the company and your login. We may ask you to confirm that the account is yours, and delete it within 30 days</li>
+            </ul>
             <p>
-                Accounts are created by the company's administrator, not in the App by the user. To have your account or your data deleted,
-                ask the administrator or write to <a href="mailto:buxorovbahodir11@gmail.com">buxorovbahodir11@gmail.com</a> with the
-                name of the company and your login. Data deleted from the server disappears from the backup copies within 30 days after that.
-                Records that the company must keep by law may be kept for as long as the law requires.
+                Data deleted from the server disappears from the backup copies within 30 days after that. Nothing else is kept, unless the
+                law requires it.
             </p>
 
             <h2>8. Your Rights</h2>
